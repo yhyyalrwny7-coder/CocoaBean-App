@@ -1,17 +1,19 @@
-# cocoa_bean
+# CocoaBean App
 
-A new Flutter project.
+# Project Idea
+This is a simple Flutter app that shows different chocolate products.
 
-## Getting Started
+# Objective
+The goal is to create a clean and easy application for users to explore chocolate items. 
 
-This project is a starting point for a Flutter application.
+# Features
+- Display chocolate products
+- Random product suggestion
+- Order button
 
-A few resources to get you started if this is your first Flutter project:
+# Technologies Used
+- Flutter
+- Dart
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Developer
+Developed by: Yahya
